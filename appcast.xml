@@ -3,30 +3,18 @@
   <channel>
     <title>VoiceInk (self-built)</title>
     <item>
-      <title>VoiceInk 2.27 (7c87d2f)</title>
-      <pubDate>Fri, 27 Nov 2026 21:53:35 +0000</pubDate>
-      <sparkle:version>202611272117</sparkle:version>
-      <sparkle:shortVersionString>2.27 (7c87d2f)</sparkle:shortVersionString>
+      <title>VoiceInk 2.27 (dd8cfec)</title>
+      <pubDate>Sat, 28 Nov 2026 20:23:59 +0000</pubDate>
+      <sparkle:version>202611282002</sparkle:version>
+      <sparkle:shortVersionString>2.27 (dd8cfec)</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/iuriio/voiceink-builds/releases/tag/v2.27-7c87d2f</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<h3>VoiceInk 2.27 (7c87d2f)</h3><ul>
-<li>Check the replacement model in the mode editor menu (fb9537bc)</li>
-<li>Add AssemblyAI STT-3.7 and fold Universal-2 into the main models (bfee2366)</li>
-<li>Point LLMkit back to Beingpax/LLMkit (66c14a2a)</li>
-<li>Stop local Whisper repeating one phrase in long recordings (47481893)</li>
-<li>Log Hybrid presses accurately when no recording is running (776c8387)</li>
-<li>Fix Fn double tap and stop Double Tap recordings with one tap (8d0180f9)</li>
-<li>Update resolved LLMkit pin (5a149fb5)</li>
-<li>Merge main into zoom-scribe-pr (fa46c2ed)</li>
-<li>Default Zoom polishing to off for new modes (2d56ea26)</li>
-<li>Use the mode's Zoom polishing setting for Scribe requests (1a4bc78e)</li>
-<li>Store Zoom polishing per mode (87d7faa5)</li>
-<li>Disconnect the previous Zoom Scribe client before replacing it (f3b6a5f7)</li>
-<li>Send Zoom polishing only for English models and keep transcode errors (8d6b6fc0)</li>
-<li>Point LLMkit to the Zoom Scribe pull request branch (1e42b8ef)</li>
-<li>Add Zoom Scribe provider with Korean, text polishing, and mode label fix (690dd092)</li>
+      <sparkle:fullReleaseNotesLink>https://github.com/iuriio/voiceink-builds/releases/tag/v2.27-dd8cfec</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>VoiceInk 2.27 (dd8cfec)</h3><ul>
+<li>Use the live permission check and check before any paste (7c3f8b3a)</li>
+<li>Handle the macOS 27.3 System &amp; App Protection Override permission (0586526e)</li>
+<li>Add Helium, Ardia, Yab and Aside website detection, and stop rejecting URLs that contain "error" (4a51c271)</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/iuriio/voiceink-builds/releases/download/v2.27-7c87d2f/VoiceInk.zip" type="application/octet-stream" sparkle:edSignature="c/eWqHCOeJ00T/nU6yzaLybgmM0AZfz7XQfH9OFtk5INIli1NQkrbt0G12o2H8cVz7Ij4REMdNAiuh4wWaWnDw==" length="72780577"/>
+      <enclosure url="https://github.com/iuriio/voiceink-builds/releases/download/v2.27-dd8cfec/VoiceInk.zip" type="application/octet-stream" sparkle:edSignature="Ru53sc8ZhC1/wFGbExQOvxYusbBmyxp98zR6NV2Nm8wOz+Js3w295cfhb9FRpfyVN7XFF80B9v8wjejErMUDDQ==" length="72833262"/>
     </item>
   </channel>
 </rss>
