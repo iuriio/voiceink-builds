@@ -3,17 +3,18 @@
   <channel>
     <title>VoiceInk (self-built)</title>
     <item>
-      <title>VoiceInk 2.27 (9d8f4a4)</title>
-      <pubDate>Sun, 29 Nov 2026 07:47:46 +0000</pubDate>
-      <sparkle:version>202611290727</sparkle:version>
-      <sparkle:shortVersionString>2.27 (9d8f4a4)</sparkle:shortVersionString>
+      <title>VoiceInk 2.27 (12a93f5)</title>
+      <pubDate>Sun, 29 Nov 2026 21:03:39 +0000</pubDate>
+      <sparkle:version>202611292031</sparkle:version>
+      <sparkle:shortVersionString>2.27 (12a93f5)</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/iuriio/voiceink-builds/releases/tag/v2.27-9d8f4a4</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<h3>VoiceInk 2.27 (9d8f4a4)</h3><ul>
-<li>Apply the settle check to every session end and count spaced words in mixed scripts (f11aa768)</li>
-<li>Learn Auto-Learn corrections from the anchored dictated region (241f3413)</li>
+      <sparkle:fullReleaseNotesLink>https://github.com/iuriio/voiceink-builds/releases/tag/v2.27-12a93f5</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>VoiceInk 2.27 (12a93f5)</h3><ul>
+<li>Smoother notifications that dismiss on click (bdcdbe73)</li>
+<li>Restore the clipboard after a late paste and recheck before replacing it (10281847)</li>
+<li>Detect failed pastes and keep the text on the clipboard (46ed534d)</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/iuriio/voiceink-builds/releases/download/v2.27-9d8f4a4/VoiceInk.zip" type="application/octet-stream" sparkle:edSignature="RnZa0gNhNMD0BlqPWs/EwAgDqLnCDIlo6YAzYofUF+ax7oelB9W0sUqdaKjquhkXTunvrQfod61TaDnC0YZOCQ==" length="72862891"/>
+      <enclosure url="https://github.com/iuriio/voiceink-builds/releases/download/v2.27-12a93f5/VoiceInk.zip" type="application/octet-stream" sparkle:edSignature="qTyYwp0RnehF5zsIN9M1cai4k7wRA541hgqerKFLavxwzMdUrBzvDMbn00t4j817NpQpEEodDjPTcB5GYqTeDg==" length="72951898"/>
     </item>
   </channel>
 </rss>
