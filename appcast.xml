@@ -3,18 +3,16 @@
   <channel>
     <title>VoiceInk (self-built)</title>
     <item>
-      <title>VoiceInk 2.27 (12a93f5)</title>
-      <pubDate>Sun, 29 Nov 2026 21:03:39 +0000</pubDate>
-      <sparkle:version>202611292031</sparkle:version>
-      <sparkle:shortVersionString>2.27 (12a93f5)</sparkle:shortVersionString>
+      <title>VoiceInk 2.27 (c7a2e27)</title>
+      <pubDate>Wed, 02 Dec 2026 02:57:23 +0000</pubDate>
+      <sparkle:version>202612020230</sparkle:version>
+      <sparkle:shortVersionString>2.27 (c7a2e27)</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/iuriio/voiceink-builds/releases/tag/v2.27-12a93f5</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<h3>VoiceInk 2.27 (12a93f5)</h3><ul>
-<li>Smoother notifications that dismiss on click (bdcdbe73)</li>
-<li>Restore the clipboard after a late paste and recheck before replacing it (10281847)</li>
-<li>Detect failed pastes and keep the text on the clipboard (46ed534d)</li>
+      <sparkle:fullReleaseNotesLink>https://github.com/iuriio/voiceink-builds/releases/tag/v2.27-c7a2e27</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>VoiceInk 2.27 (c7a2e27)</h3><ul>
+<li>Reduce peak memory when importing audio files (e32e5703)</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/iuriio/voiceink-builds/releases/download/v2.27-12a93f5/VoiceInk.zip" type="application/octet-stream" sparkle:edSignature="qTyYwp0RnehF5zsIN9M1cai4k7wRA541hgqerKFLavxwzMdUrBzvDMbn00t4j817NpQpEEodDjPTcB5GYqTeDg==" length="72951898"/>
+      <enclosure url="https://github.com/iuriio/voiceink-builds/releases/download/v2.27-c7a2e27/VoiceInk.zip" type="application/octet-stream" sparkle:edSignature="9xsLcEEFFHCvJcRmh/Pj8BZErYXmpaSo+eaCkIzDusiby38I2xA2NAG9Fm3fDvcB1qc6cFsoZAidlPmhPoOUAg==" length="72950306"/>
     </item>
   </channel>
 </rss>
