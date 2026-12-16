@@ -23,8 +23,8 @@ grep -q "ICloudSyncService.prepareAtLaunch()" "$APP" || fail "anchor AppDefaults
 perl -0pi -e 's/^([ \t]*)(AppShortcuts\.updateAppShortcutParameters\(\)\n)/$1$2\n$1ICloudSyncService.shared.start(\n$1    dependencies: ICloudSyncService.Dependencies(\n$1        enhancementService: enhancementService,\n$1        recordingShortcutManager: recordingShortcutManager,\n$1        menuBarManager: menuBarManager,\n$1        recorderUIManager: recorderUIManager,\n$1        transcriptionModelManager: transcriptionModelManager,\n$1        modelContext: resolvedContainer.mainContext))\n/m' "$APP"
 grep -q "ICloudSyncService.shared.start(" "$APP" || fail "anchor AppShortcuts.updateAppShortcutParameters() not found"
 
-# 3. Settings section, right above "Backup" (Export/Import Settings).
-perl -0pi -e 's/^([ \t]*)(Section \{\n\s*LabeledContent\("Export Settings"\))/$1ICloudSyncSettingsSection()\n\n$1$2/m' "$SETTINGS"
-grep -q "ICloudSyncSettingsSection()" "$SETTINGS" || fail "anchor Export Settings section not found"
+# 3. Settings card, right above the "Backup" card (Export/Import Settings).
+perl -0pi -e 's/^([ \t]*)(SettingsSection\(\s*"Backup")/$1ICloudSyncSettingsSection()\n\n$1$2/m' "$SETTINGS"
+grep -q "ICloudSyncSettingsSection()" "$SETTINGS" || fail "anchor SettingsSection(\"Backup\") not found"
 
 echo "icloud-sync: applied"

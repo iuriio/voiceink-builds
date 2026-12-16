@@ -135,13 +135,22 @@ jobs:
           grep -q "generic/platform=macOS" Makefile || { echo "Makefile patch failed"; exit 1; }
 
       - name: Add iCloud Drive sync
-        run: self/patches/icloud-sync/apply.sh upstream
+        run: |
+          if ! self/patches/icloud-sync/apply.sh upstream; then
+            # An anchor moved upstream: still ship the update, without sync.
+            echo "::warning::iCloud sync patch did not apply; building without it. Update patches/icloud-sync."
+            git -C upstream checkout -- VoiceInk/App/VoiceInk.swift VoiceInk/Features/Settings/Views/SettingsView.swift
+            rm -rf upstream/VoiceInk/Features/ICloudSync
+            echo "ICLOUD_SYNC=off" >> "$GITHUB_ENV"
+          fi
 
       - name: Build (make local)
         working-directory: upstream
         run: |
           set -o pipefail
-          if make local LOCAL_CODESIGN_IDENTITY="$IDENTITY" 2>&1 | tee build.log; then
+          if [ "${ICLOUD_SYNC:-}" = "off" ]; then
+            make local LOCAL_CODESIGN_IDENTITY="$IDENTITY"
+          elif make local LOCAL_CODESIGN_IDENTITY="$IDENTITY" 2>&1 | tee build.log; then
             echo "ICLOUD_SYNC=on" >> "$GITHUB_ENV"
           else
             # Upstream moved code the sync patch depends on: still ship the update, without sync.
