@@ -3,16 +3,75 @@
   <channel>
     <title>VoiceInk (self-built)</title>
     <item>
-      <title>VoiceInk 2.27 (c7a2e27)</title>
-      <pubDate>Wed, 02 Dec 2026 02:57:23 +0000</pubDate>
-      <sparkle:version>202612020230</sparkle:version>
-      <sparkle:shortVersionString>2.27 (c7a2e27)</sparkle:shortVersionString>
+      <title>VoiceInk 2.30 (5cf884d)</title>
+      <pubDate>Wed, 16 Dec 2026 19:25:46 +0000</pubDate>
+      <sparkle:version>202612161856</sparkle:version>
+      <sparkle:shortVersionString>2.30 (5cf884d)</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/iuriio/voiceink-builds/releases/tag/v2.27-c7a2e27</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<h3>VoiceInk 2.27 (c7a2e27)</h3><ul>
-<li>Reduce peak memory when importing audio files (e32e5703)</li>
+      <sparkle:fullReleaseNotesLink>https://github.com/iuriio/voiceink-builds/releases/tag/v2.30-5cf884d</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<h3>VoiceInk 2.30 (5cf884d)</h3><ul>
+<li>Apply changed timing to layer animations on update (485d2b67)</li>
+<li>Move looping animations to Core Animation to fix idle CPU (#1138) (adc74a9d)</li>
+<li>Flatten History and Quick History lists to stop scroll freezes (3d035303)</li>
+<li>Free local models before quitting to avoid a GGML crash on exit (4ed44afe)</li>
+<li>Mark temporary pastes as concealed and keep them on this Mac (82f44bb5)</li>
+<li>Fix recorder crash on recording start by turning off SwiftUI window sizing (d5f7aab2)</li>
+<li>Add Gemini Transcribe 1 with Live 1 for real-time, cap Gemini vocabulary at 1,000 terms, and bump LLMkit (d8674695)</li>
+<li>Add 2.30 release notes and appcast (baf4556c)</li>
+<li>Bump version to 2.30 (build 230) (32638e7b)</li>
+<li>Translate the apps tile placeholder, model download failure notice and FluidAudio preparing status, and keep the string catalog in Xcode's order (106bd464)</li>
+<li>Add string catalog entries for the Insights apps tile placeholder (97783d0a)</li>
+<li>Show IBM and Sber logos for Granite Speech 5.0 and GigaAM Multilingual instead of the generic waveform icon (30fb421a)</li>
+<li>Switch the dashboard highlight from lime to periwinkle, and show apps in Insights only after 10,000 tracked words, with a progress placeholder until then (60591ce2)</li>
+<li>Keep the transcribe.cpp model loaded for the whole live session so Cohere no longer reloads it on every streaming pass (2b31e007)</li>
+<li>Cut the pre-paste wait from 200 ms to 50 ms so dictated text lands faster after stopping (a660c3d7)</li>
+<li>Add Cohere Transcribe 2 and Nano via transcribe.cpp 0.6.0 with real-time streaming, plus GigaAM Multilingual and Granite Speech 5.0; fix model sizes and download lag (94e86c03)</li>
+<li>Recognize Nemotron downloads that ship encoder_v2 instead of encoder, so fresh downloads show as ready after the FluidAudio update (495ade15)</li>
+<li>Update Swift packages: mlx-swift-lm 3.33.0, swift-huggingface 1.0.1, ZIPFoundation 0.9.21, FluidAudio main, plus newer transitive dependencies (ad475b4f)</li>
+<li>Skip paste when the transcript is blank so empty recordings no longer paste a lone space (9e3c0774)</li>
+<li>Pin LLMkit to Beingpax/LLMkit and stop refreshing OpenRouter capabilities during dictation (d5a3285f)</li>
+<li>Remove outdated Zoom Scribe provider tests (d11f0489)</li>
+<li>Retry the Ollama check at launch while Ollama is still starting (#999) (a355e3e1)</li>
+<li>Offer Restart Audio when a mic switch fails because macOS audio is stuck (#1086) (87222de4)</li>
+<li>Use plain Settings-style headers on AI Models and Dictionary (8f5298d9)</li>
+<li>Update cloud transcription models (f02c9d45)</li>
+<li>Add volume control for recording sounds (#1097) (5a1e60e1)</li>
+<li>Simplify prompt migration: update unedited built-ins, keep custom prompts working, drop mode context carry-over, and remove unused context strings (59ddd456)</li>
+<li>Redesign Home as a bento with time-saved hero, book milestones, momentum lines, skeleton tiles and recent transcripts; localize number formats; widen and center Settings; frosted AI Models and Dictionary headers (d04f444d)</li>
+<li>Use Apple text styles across the app, fix Japanese and Chinese Dashboard wrapping, align search, Pro and History layouts, and remove unused code (a88b4e76)</li>
+<li>Propagate cancellation in capability refresh and update LLMkit pin (0685db7e)</li>
+<li>Pass custom vocabulary and language to OpenRouter transcription (254e6200)</li>
+<li>Add Learn more links to the docs for triggers, AI enhancement, prompt variables, custom commands, recommended models, Local CLI, custom models, pasting, and vocabulary (626d9b2d)</li>
+<li>Make the redesign consistent: system switches, matching pickers, shared cards, pills, fields, panel headers and empty states, page titles, system accent colour; fix modes staying dimmed after a cancelled drag (20f432f5)</li>
+<li>Simplify Rewrite and Assistant prompts, and recognize built-in prompts from every v2 release when migrating (0bae6f37)</li>
+<li>Translate prompt editor strings into German, French, Japanese and Chinese (c545d3b9)</li>
+<li>Lock Home until 30 minutes and move buttons to glass (4cf8e5b6)</li>
+<li>Keep dashboard stats fresh and cheap to refresh (0828efa3)</li>
+<li>Use an English word list to make vocabulary correction safer (7ec26961)</li>
+<li>Refine onboarding with version-aware permission help and Parakeet Ultra (5d015545)</li>
+<li>Refine Mini catalog copy and detail cleanup (baa49449)</li>
+<li>Add VoiceInk Refine Mini and recommend it over V1 (449d940a)</li>
+<li>Redesign Transcribe Audio and finish the remaining button and settings updates (3d498a4b)</li>
+<li>Move prompts to variables, redesign the prompt editor, and remove obsolete code (2e655611)</li>
+<li>Refine side panel surfaces and centralize app directories (56cb2d38)</li>
+<li>Refine app interfaces and streamline core workflows (c88b54f9)</li>
+<li>Redesign the Pro page and Dashboard trial section with a titanium card and activation bloom (59cad04b)</li>
+<li>Remove stale strings and translate Software Update (5ba343c2)</li>
+<li>Move Settings and Audio onto compact settings cards (2cdd8e41)</li>
+<li>Use 20pt corners for all grouped cards and remove unneeded comments (e1cf1cd6)</li>
+<li>Add in-app search and refine settings views (a8c2af32)</li>
+<li>Show app shares as percentages and keep the History mode filter steady (03bcf47b)</li>
+<li>Refine the dashboard and Insights layouts, and track reliability per period (8c788002)</li>
+<li>Redesign the dashboard and make the main window resizable (b970373e)</li>
+<li>Share the grouped card between the AI Models catalog and History (141c5e26)</li>
+<li>Redesign the AI Models catalog (932cd196)</li>
+<li>Show the Processed step and a line-aware diff in History (4a1d917f)</li>
+<li>Clean up localizations and simplify History rows (4eb58500)</li>
+<li>Redesign History, Quick History and recent transcripts (57863bc0)</li>
+<li>Revamp the Insights dashboard (759e247f)</li>
+<li>Show the Processed step and a line-aware diff in History (745ea70d)</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/iuriio/voiceink-builds/releases/download/v2.27-c7a2e27/VoiceInk.zip" type="application/octet-stream" sparkle:edSignature="9xsLcEEFFHCvJcRmh/Pj8BZErYXmpaSo+eaCkIzDusiby38I2xA2NAG9Fm3fDvcB1qc6cFsoZAidlPmhPoOUAg==" length="72950306"/>
+      <enclosure url="https://github.com/iuriio/voiceink-builds/releases/download/v2.30-5cf884d/VoiceInk.zip" type="application/octet-stream" sparkle:edSignature="hrKEs4rA1OpH4VkD3e/FIAsHsotzU9w/chJ0dfSKKBizoW4H6HV6E/dzEqfBD6CcqyIKmcchymc/PzU/6d8oAQ==" length="78729885"/>
     </item>
   </channel>
 </rss>
